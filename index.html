@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BeeCleaning — professional cleaning services in South West London, Surrey. Homes, offices, end of tenancy, deep cleaning.">
+  <title>BeeCleaning — Professional Cleaning Services in South West London</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">🐝 Bee<span>Cleaning</span></a>
+    <div class="nav__phone">
+      <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.72 11.72 0 003.66.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.72 11.72 0 00.59 3.66 1 1 0 01-.24 1.01l-2.23 2.12z"/></svg>
+      <a href="tel:+447557500041">+44 7557 500 041</a>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#hero" class="nav__link" data-i18n="navHome">Home</a></li>
+      <li><a href="#services" class="nav__link" data-i18n="navServices">Services</a></li>
+      <li><a href="#pricing" class="nav__link" data-i18n="navPricing">Pricing</a></li>
+      <li><a href="#reviews" class="nav__link" data-i18n="navReviews">Reviews</a></li>
+      <li><a href="#contacts" class="nav__link" data-i18n="navContacts">Contacts</a></li>
+    </ul>
+    <div class="nav__right">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+      <button class="nav__cta" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})" data-i18n="navCta">Book Now</button>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" data-i18n="navHome">Home</a>
+  <a href="#services" data-i18n="navServices">Services</a>
+  <a href="#pricing" data-i18n="navPricing">Pricing</a>
+  <a href="#reviews" data-i18n="navReviews">Reviews</a>
+  <a href="#contacts" data-i18n="navContacts">Contacts</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__content">
+        <div class="hero__badge reveal"><span class="hero__badge-dot"></span> <span data-i18n="heroBadge">Available 7 days a week</span></div>
+        <h1 class="hero__title reveal" data-i18n="heroTitle">Cleaning Services<br>in <em>South West London</em></h1>
+        <p class="hero__desc reveal" data-i18n="heroDesc">Cleanliness and order — without the hassle. Welcome to BeeCleaning, a professional cleaning company. We'll take care of your home, flat, or office — giving you more time to live, relax, and enjoy.</p>
+        <div class="hero__actions reveal">
+          <button class="btn btn--primary" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})" data-i18n="heroBtn1">Book a Cleaning</button>
+          <button class="btn btn--outline" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" data-i18n="heroBtn2">Our Services</button>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__image" style="width:100%;aspect-ratio:4/3;border-radius:16px;background:linear-gradient(135deg,#fef9f0,#ffebc8);display:flex;align-items:center;justify-content:center;font-size:6rem">🏠✨</div>
+        <div class="hero__float hero__float--1">⭐ <span>5.0 Rating</span></div>
+        <div class="hero__float hero__float--2">🧹 <span>150+ Clients</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="container">
+    <div class="benefits__grid">
+      <div class="benefit reveal"><div class="benefit__icon">🧹</div><div class="benefit__text" data-i18n="b1">Experienced & trusted cleaners</div></div>
+      <div class="benefit reveal"><div class="benefit__icon">🕒</div><div class="benefit__text" data-i18n="b2">Flexible schedules</div></div>
+      <div class="benefit reveal"><div class="benefit__icon">🌱</div><div class="benefit__text" data-i18n="b3">Eco-friendly products</div></div>
+      <div class="benefit reveal"><div class="benefit__icon">💷</div><div class="benefit__text" data-i18n="b4">Transparent pricing</div></div>
+      <div class="benefit reveal"><div class="benefit__icon">⭐</div><div class="benefit__text" data-i18n="b5">Quality guaranteed</div></div>
+    </div>
+    <div class="areas" style="margin-top:40px">
+      <div class="areas__label reveal" data-i18n="areasLabel">WE SERVE</div>
+      <div class="areas__list reveal" data-i18n="areasText">Esher · Surbiton · Chessington · Epsom · Hampton · Ewell · Sutton · Horton Court · New Malden · Worcester Park</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section__header section__header--center">
+      <span class="section__label reveal" data-i18n="svcLabel">SERVICES</span>
+      <h2 class="section__title reveal" data-i18n="svcTitle">What We Offer</h2>
+      <p class="section__desc reveal" data-i18n="svcDesc">A full range of professional cleaning services for homes, apartments, and businesses.</p>
+    </div>
+    <div class="services__tabs reveal">
+      <button class="tab-btn active" data-tab="tab-home" data-i18n="tabHome">Home & Apartment</button>
+      <button class="tab-btn" data-tab="tab-office" data-i18n="tabOffice">Office & Business</button>
+    </div>
+    <div id="tab-home" class="tab-content active">
+      <div class="services__grid">
+        <div class="service-card reveal"><div class="service-card__icon">🧹</div><h3 class="service-card__title" data-i18n="h1t">Regular Cleaning</h3><p class="service-card__desc" data-i18n="h1d">Maintaining cleanliness in the home according to a convenient schedule.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">✨</div><h3 class="service-card__title" data-i18n="h2t">Deep Cleaning</h3><p class="service-card__desc" data-i18n="h2d">Thorough cleaning of all rooms, hard-to-reach places, and surfaces.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🔑</div><h3 class="service-card__title" data-i18n="h3t">End of Tenancy</h3><p class="service-card__desc" data-i18n="h3d">Bringing the property to perfect condition for renting out or moving in.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🔨</div><h3 class="service-card__title" data-i18n="h4t">After Builders</h3><p class="service-card__desc" data-i18n="h4d">Thorough removal of construction dust and renovation residues.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🪟</div><h3 class="service-card__title" data-i18n="h5t">Window Cleaning</h3><p class="service-card__desc" data-i18n="h5d">Crystal-clear windows inside and outside (ground floors).</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🛋️</div><h3 class="service-card__title" data-i18n="h6t">Carpet & Furniture</h3><p class="service-card__desc" data-i18n="h6d">Professional carpet and upholstery cleaning.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">👔</div><h3 class="service-card__title" data-i18n="h7t">Laundry & Ironing</h3><p class="service-card__desc" data-i18n="h7d">Assistance with linen and clothing (on request).</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🏡</div><h3 class="service-card__title" data-i18n="h8t">Balcony & Garage</h3><p class="service-card__desc" data-i18n="h8d">Keeping order not only inside the home but also outside.</p></div>
+      </div>
+    </div>
+    <div id="tab-office" class="tab-content">
+      <div class="services__grid">
+        <div class="service-card reveal"><div class="service-card__icon">🏢</div><h3 class="service-card__title" data-i18n="o1t">Regular Office Cleaning</h3><p class="service-card__desc" data-i18n="o1d">Scheduled office cleaning according to agreement.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🍽️</div><h3 class="service-card__title" data-i18n="o2t">Shops & Restaurants</h3><p class="service-card__desc" data-i18n="o2d">Cleaning of shops, restaurants, and cafes.</p></div>
+        <div class="service-card reveal"><div class="service-card__icon">🎉</div><h3 class="service-card__title" data-i18n="o3t">After Party</h3><p class="service-card__desc" data-i18n="o3d">Fast and efficient clean-up after celebrations or gatherings.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing" style="background:#f5f6f8">
+  <div class="container">
+    <div class="section__header section__header--center">
+      <span class="section__label reveal" data-i18n="prcLabel">PRICING</span>
+      <h2 class="section__title reveal" data-i18n="prcTitle">Transparent Pricing</h2>
+      <p class="section__desc reveal" data-i18n="prcDesc">Fair and competitive rates. Contact us for a free, no-obligation quote.</p>
+    </div>
+    <div class="pricing__grid">
+      <div class="price-card reveal">
+        <h3 class="price-card__title" data-i18n="p1t">Regular Cleaning</h3>
+        <div class="price-card__price" data-i18n="p1p">£15<small data-i18n="p1u">/hour</small></div>
+        <ul class="price-card__list">
+          <li data-i18n="p1f1">Weekly or fortnightly visits</li>
+          <li data-i18n="p1f2">All cleaning products included</li>
+          <li data-i18n="p1f3">Same trusted cleaner</li>
+          <li data-i18n="p1f4">Flexible scheduling</li>
+        </ul>
+        <button class="btn btn--primary" style="width:100%;justify-content:center" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})" data-i18n="navCta">Book Now</button>
+      </div>
+      <div class="price-card price-card--popular reveal">
+        <h3 class="price-card__title" data-i18n="p2t">Deep Cleaning</h3>
+        <div class="price-card__price" data-i18n="p2p">£20<small data-i18n="p2u">/hour</small></div>
+        <ul class="price-card__list">
+          <li data-i18n="p2f1">Thorough top-to-bottom clean</li>
+          <li data-i18n="p2f2">Inside appliances & cabinets</li>
+          <li data-i18n="p2f3">Hard-to-reach areas</li>
+          <li data-i18n="p2f4">Professional equipment</li>
+        </ul>
+        <button class="btn btn--primary" style="width:100%;justify-content:center" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})" data-i18n="navCta">Book Now</button>
+      </div>
+      <div class="price-card reveal">
+        <h3 class="price-card__title" data-i18n="p3t">End of Tenancy</h3>
+        <div class="price-card__price" data-i18n="p3p">From £180</div>
+        <ul class="price-card__list">
+          <li data-i18n="p3f1">Full property clean</li>
+          <li data-i18n="p3f2">Deposit-back guarantee</li>
+          <li data-i18n="p3f3">Oven & fridge included</li>
+          <li data-i18n="p3f4">Window cleaning included</li>
+        </ul>
+        <button class="btn btn--primary" style="width:100%;justify-content:center" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})" data-i18n="navCta">Book Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section booking" id="booking">
+  <div class="container">
+    <div class="section__header section__header--center">
+      <span class="section__label reveal" data-i18n="bkLabel">BOOKING</span>
+      <h2 class="section__title reveal" style="color:#fff" data-i18n="bkTitle">Book Your Cleaning</h2>
+      <p class="section__desc reveal" data-i18n="bkDesc">Fill out the form and we'll get back to you shortly.</p>
+    </div>
+    <form class="booking__form reveal" id="bookingForm">
+      <div class="form-row">
+        <div class="form-group"><label data-i18n="fName">Full Name</label><input type="text" required data-i18n="fName"></div>
+        <div class="form-group"><label data-i18n="fPhone">Phone Number</label><input type="tel" required data-i18n="fPhone"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label data-i18n="fEmail">Email</label><input type="email" data-i18n="fEmail"></div>
+        <div class="form-group"><label data-i18n="fAddress">Cleaning Address</label><input type="text" required data-i18n="fAddress"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label data-i18n="fProperty">Type of Property</label>
+          <select>
+            <option data-i18n="fpFlat">Flat / Apartment</option>
+            <option data-i18n="fpHouse">House</option>
+            <option data-i18n="fpOffice">Office</option>
+            <option data-i18n="fpComm">Commercial Property</option>
+            <option data-i18n="fpOther">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-i18n="fCleaning">Type of Cleaning</label>
+          <select>
+            <option data-i18n="fcDeep">Deep Cleaning</option>
+            <option data-i18n="fcReg">Regular / Maintenance</option>
+            <option data-i18n="fcBuilders">After Builders</option>
+            <option data-i18n="fcTenancy">End of Tenancy</option>
+            <option data-i18n="fcOther">Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label data-i18n="fDate">Preferred Date</label><input type="date" required></div>
+        <div class="form-group"><label data-i18n="fTime">Preferred Time</label><input type="time"></div>
+      </div>
+      <div class="form-group"><label data-i18n="fNotes">Additional Notes</label><textarea data-i18n="fNotes"></textarea></div>
+      <div class="form-group">
+        <label data-i18n="fPay">Payment Method</label>
+        <div class="checkbox-group">
+          <label class="checkbox-label"><input type="radio" name="pay" value="cash" checked><span data-i18n="fpayCash">Cash</span></label>
+          <label class="checkbox-label"><input type="radio" name="pay" value="card"><span data-i18n="fpayCard">Bank Card</span></label>
+        </div>
+      </div>
+      <button type="submit" class="form-submit" data-i18n="fSubmit">📤 Submit Request</button>
+    </form>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section__header section__header--center">
+      <span class="section__label reveal" data-i18n="revLabel">REVIEWS</span>
+      <h2 class="section__title reveal" data-i18n="revTitle">What Our Clients Say</h2>
+      <p class="section__desc reveal" data-i18n="revDesc">We value every client and strive to exceed expectations.</p>
+    </div>
+    <div class="reviews__grid">
+      <div class="review-card reveal">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text" data-i18n="r1t">"I booked a post-renovation cleaning. The team arrived on time, cleaned every dusty corner and even did the windows. I'm very happy with the result!"</p>
+        <div class="review-card__author" data-i18n="r1a">— Michael P.</div>
+        <div class="review-card__location" data-i18n="r1l">Kingston</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text" data-i18n="r2t">"Fantastic job! The team cleaned our office in just three hours — everything's sparkling. They were careful, efficient, and very friendly. Highly recommend!"</p>
+        <div class="review-card__author" data-i18n="r2a">— Amanda S.</div>
+        <div class="review-card__location" data-i18n="r2l">Esher</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__text" data-i18n="r3t">"We ordered an End of Tenancy Cleaning before moving out. Everything was spotless — even the letting agency was impressed. Thank you so much!"</p>
+        <div class="review-card__author" data-i18n="r3a">— Peter K.</div>
+        <div class="review-card__location" data-i18n="r3l">Surbiton</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="section" id="contacts" style="background:#f5f6f8">
+  <div class="container">
+    <div class="section__header section__header--center">
+      <span class="section__label reveal" data-i18n="ctLabel">CONTACTS</span>
+      <h2 class="section__title reveal" data-i18n="ctTitle">Get in Touch</h2>
+      <p class="section__desc reveal" data-i18n="ctDesc">Have questions or want to book a cleaning? We'll be happy to help!</p>
+    </div>
+    <div class="contact__grid reveal">
+      <div class="contact__info">
+        <div class="contact-item">
+          <div class="contact-item__icon">📞</div>
+          <div><div class="contact-item__label" data-i18n="ctPhone">Phone</div><div class="contact-item__value"><a href="tel:+447557500041">+44 7557 500 041</a></div></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item__icon">💬</div>
+          <div><div class="contact-item__label" data-i18n="ctWa">WhatsApp</div><div class="contact-item__value"><a href="https://wa.me/447557500041" target="_blank">+44 7557 500 041</a></div></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item__icon">✉️</div>
+          <div><div class="contact-item__label" data-i18n="ctEmail">Email</div><div class="contact-item__value"><a href="mailto:info@beecleaning.co.uk">info@beecleaning.co.uk</a></div></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item__icon">📍</div>
+          <div><div class="contact-item__label" data-i18n="ctAddr">Address</div><div class="contact-item__value" data-i18n="ctAddrVal">South West London, Surrey</div></div>
+        </div>
+        <div class="contact__langs">
+          <div class="contact__langs-title" data-i18n="ctLangTitle">🌐 We speak your language</div>
+          <div class="contact__langs-text" data-i18n="ctLangText">We speak English, Ukrainian, and Russian — communication is always easy and comfortable.</div>
+        </div>
+      </div>
+      <div class="contact__map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d79828.7!2d-0.35!3d51.37!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876079e5d55c4c1%3A0x92b1a1d05b2c9f0!2sSurbiton!5e0!3m2!1sen!2suk!4v1" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">🐝 Bee<span>Cleaning</span></div>
+        <p class="footer__brand-desc" data-i18n="ftDesc">Professional cleaning company in South West London. Quality, trust, and comfort.</p>
+      </div>
+      <div>
+        <h4 class="footer__heading" data-i18n="ftNav">Navigation</h4>
+        <a href="#hero" class="footer__link" data-i18n="navHome">Home</a>
+        <a href="#services" class="footer__link" data-i18n="navServices">Services</a>
+        <a href="#pricing" class="footer__link" data-i18n="navPricing">Pricing</a>
+        <a href="#reviews" class="footer__link" data-i18n="navReviews">Reviews</a>
+        <a href="#contacts" class="footer__link" data-i18n="navContacts">Contacts</a>
+      </div>
+      <div>
+        <h4 class="footer__heading" data-i18n="ftSvc">Services</h4>
+        <a href="#services" class="footer__link" data-i18n="h1t">Regular Cleaning</a>
+        <a href="#services" class="footer__link" data-i18n="h2t">Deep Cleaning</a>
+        <a href="#services" class="footer__link" data-i18n="h3t">End of Tenancy</a>
+        <a href="#services" class="footer__link" data-i18n="h4t">After Builders</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span data-i18n="ftCopy">© 2026 BeeCleaning. All rights reserved.</span>
+      <span>+44 7557 500 041 · info@beecleaning.co.uk</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
